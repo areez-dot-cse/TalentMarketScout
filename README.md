@@ -14,11 +14,10 @@ It asks only what it must. It searches live job ads with LLM tool calling, and *
 | **Sample runs** | [clear: Senior Data Analyst, Bangalore](samples/clear_senior-data-analyst-bangalore/brief.md) · [ambiguous: Engineer, Texas](samples/ambiguous_engineer-texas/brief.md) |
 | **Write-up (1 page)** | [docs/WRITEUP.md](docs/WRITEUP.md) |
 | **Architecture and state, in depth** | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
-| **Demo walkthrough script** | [docs/DEMO.md](docs/DEMO.md) |
 
 ## Try it in one minute
 
-1. Open the live demo.
+1. Open the live URL.
 2. Hover over the ⓘ for suggested inputs, then type **`Engineer, Texas`**.
 3. The agent pauses with up to 3 questions. Answer *Software*, *Austin* and *a few years*. "A few years" is vague, so the agent asks again for a level. Answer *Senior*.
 4. It pauses a second time to show its **search plan**. Approve it, or change a field first.
