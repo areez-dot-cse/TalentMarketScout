@@ -1,0 +1,14 @@
+flowchart LR
+    A["Jooble job<br/>(raw JSON)"] --> B["normalize()<br/>strip HTML · trim to 500 chars<br/>parse_salary(): min · max · period"]
+    B --> C{"keep_reason()<br/>excluded word in title?<br/>older than window?<br/>wrong job type?"}
+    C -->|drop| X1["counted as<br/>filtered_out"]
+    C -->|keep| D["dedupe()<br/>same id, or same<br/>title + company + place"]
+    D --> E{"title_matches()<br/>title has the role's<br/>core words?"}
+    E -->|no| X2["dropped"]
+    E -->|yes| F["analyse_batch (LLM)<br/>relevant? level? skills?"]
+    F --> G{"skill_in_text()<br/>does THIS ad name it?"}
+    G -->|no| X3["skill dropped<br/>(logged)"]
+    G -->|yes| H["build_skill_map()<br/>LLM merges spellings<br/>same_skill() checks each merge"]
+    H --> I{"compute_stats()<br/>relevant? allowed level?<br/>employer or job title?"}
+    I -->|no| X4["excluded and counted"]
+    I -->|yes| J["counted once per ad<br/>→ MarketStats"]

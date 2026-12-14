@@ -1,0 +1,41 @@
+flowchart TD
+    subgraph L1["1 · Entry points"]
+        api["api.py<br/>FastAPI: start · poll · resume"]
+        cli["cli.py<br/>terminal runner"]
+        ui["frontend/ (React)<br/>calls the API"]
+    end
+    subgraph L2["2 · The agent"]
+        graphpy["graph.py<br/>StateGraph · 3 routers · checkpointer"]
+        state["state.py<br/>ScoutState"]
+    end
+    subgraph L3["3 · Nodes (scout/nodes/)"]
+        nodes["intake · clarify · plan · review · fetch ·<br/>broaden · analyse · aggregate · brief"]
+    end
+    subgraph L4["4 · Services"]
+        llm["llm.py<br/>Nemotron client · retries"]
+        prompts["prompts.py"]
+        analytics["analytics.py<br/>all maths · parsing · facts"]
+        tools["tools/jooble.py<br/>search_jobs @tool"]
+        store["store.py<br/>SqliteStore prefs"]
+        render["render.py<br/>JSON → Markdown"]
+    end
+    subgraph L5["5 · Foundations"]
+        schemas["schemas.py<br/>Pydantic models"]
+        config["config.py<br/>settings from env"]
+    end
+    ui --> api
+    api --> graphpy
+    cli --> graphpy
+    api --> store
+    cli --> store
+    graphpy --> nodes
+    graphpy --> state
+    nodes --> llm
+    nodes --> prompts
+    nodes --> analytics
+    nodes --> tools
+    nodes --> store
+    nodes --> render
+    tools --> analytics
+    L4 --> L5
+    L2 --> L5

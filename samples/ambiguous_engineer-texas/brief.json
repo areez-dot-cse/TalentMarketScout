@@ -1,0 +1,885 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas, United States",
+  "seniority": "senior",
+  "generated_at": "2026-12-14 02:31 UTC",
+  "summary": "Many employers are hiring senior software engineers in Austin, and most ads are fresh. Typical pay sits in the middle of a wide range, though some ads lack a stated level or salary. Lead with Backend Engineering, Large Language Models, Python, and Artificial Intelligence to attract the right candidates.",
+  "key_numbers": [
+    {
+      "label": "Job ads found",
+      "value": "80",
+      "detail": "from the last 30 days"
+    },
+    {
+      "label": "Employers hiring",
+      "value": "51",
+      "detail": ""
+    },
+    {
+      "label": "Posted this week",
+      "value": "56%",
+      "detail": "typical ad is 5 days old"
+    },
+    {
+      "label": "Typical pay",
+      "value": "USD 165,400",
+      "detail": "a year, from 41 ads that list pay"
+    },
+    {
+      "label": "Most named skill",
+      "value": "Backend Engineering",
+      "detail": "in 6 of 80 ads"
+    }
+  ],
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "11 senior ads do not state the job level.",
+      "postings_behind": 80,
+      "confidence": "High",
+      "evidence_ids": [
+        "186704738689034835",
+        "2610589740515566861",
+        "8077847348904867034",
+        "4907582889685478186",
+        "4582130175904625280"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "Apple Inc leads with 6 ads.",
+      "postings_behind": 80,
+      "confidence": "High",
+      "evidence_ids": [
+        "4582130175904625280",
+        "1392818289735067598",
+        "-6186981608634622190",
+        "186704738689034835",
+        "2610589740515566861"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "39 ads list no salary.",
+      "postings_behind": 80,
+      "confidence": "High",
+      "evidence_ids": [
+        "186704738689034835",
+        "2610589740515566861",
+        "8077847348904867034",
+        "4907582889685478186",
+        "4582130175904625280"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Half of listed salaries fall between USD 149,400 and USD 186,400.",
+      "postings_behind": 41,
+      "confidence": "High",
+      "evidence_ids": [
+        "186704738689034835",
+        "2610589740515566861",
+        "4907582889685478186",
+        "588263447004440827",
+        "-3794989835337289681"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "53 ads name a specific skill or tool.",
+      "postings_behind": 80,
+      "confidence": "High",
+      "evidence_ids": [
+        "186704738689034835",
+        "2610589740515566861",
+        "8077847348904867034",
+        "4907582889685478186",
+        "4582130175904625280"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Senior Software Engineer",
+    "salary_band": {
+      "low": 165400.0,
+      "high": 186400.0,
+      "currency": "USD",
+      "period": "annual",
+      "basis": "from typical pay to the upper-middle of listed salaries, so the offer stands out; from 41 ads"
+    },
+    "lead_skills": [
+      "Backend Engineering",
+      "Large Language Models",
+      "Python",
+      "Artificial Intelligence"
+    ],
+    "rationale": "High employer count and fresh ads signal a competitive market; move quickly and highlight top skills in job ads."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Many employers are hiring the same senior profile, most ads are recent, and pay is widely spread, so speed and strong ads matter."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "Which kind of engineer: Software, Civil, Mechanical or Electrical?",
+        "answer": "Software"
+      },
+      {
+        "question": "Which city in Texas: Austin, Dallas, Houston, San Antonio or another city?",
+        "answer": "Austin"
+      },
+      {
+        "question": "What experience level: Intern, Junior, Mid, Senior, Lead or any level?",
+        "answer": "a few years"
+      },
+      {
+        "question": "Which experience level fits best: Junior (0–2 years), Mid (3–4 years), Senior (5–8 years), or Lead (9+ years)?",
+        "answer": "Senior"
+      }
+    ],
+    "postings_fetched": 82,
+    "postings_analysed": 80,
+    "search_attempts": [
+      "Searched for Senior Software Engineer, Senior Software Developer, Senior Full Stack Engineer, Senior Backend Engineer in Austin, Texas, ads from the last 30 days",
+      "You approved the plan",
+      "Search 1: 82 matching ads found"
+    ],
+    "assumptions": [
+      "Pay is shown in USD, the local currency",
+      "You did not say remote, hybrid or office, so all of them were included",
+      "You did not say permanent or contract, so both were included",
+      "4 hourly salaries were turned into yearly pay (2,080 working hours a year)",
+      "2 monthly salaries were turned into yearly pay (12 months a year)",
+      "35 salaries did not say per hour, month or year, so we judged from the amount",
+      "11 ads did not say the level and were kept; 2 ads for other levels were left out"
+    ],
+    "errors": [
+      "aggregate: rejected 25 skill merge(s) that grouped different skills under one name"
+    ]
+  },
+  "currency_note": null,
+  "evidence": [
+    {
+      "id": "186704738689034835",
+      "title": "Senior Software Engineer, Deploy at Scale",
+      "company": "Cloudflare, Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$194k - $266k",
+      "url": "https://jooble.org/jdp/186704738689034835"
+    },
+    {
+      "id": "2610589740515566861",
+      "title": "Senior Software Engineer, R2 Gateway",
+      "company": "Cloudflare, Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$194k - $266k",
+      "url": "https://jooble.org/jdp/2610589740515566861"
+    },
+    {
+      "id": "8077847348904867034",
+      "title": "Senior Forward Deployed Software Engineer",
+      "company": "Saronic Technologies",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/8077847348904867034"
+    },
+    {
+      "id": "4907582889685478186",
+      "title": "Senior Software Engineer, Cloudflare Hyperdrive",
+      "company": "Cloudflare, Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$194k - $266k",
+      "url": "https://jooble.org/jdp/4907582889685478186"
+    },
+    {
+      "id": "4582130175904625280",
+      "title": "Senior Software Frameworks Engineer",
+      "company": "Apple Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/4582130175904625280"
+    },
+    {
+      "id": "588263447004440827",
+      "title": "Senior Software Engineer",
+      "company": "PayPal",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$130.5k - $193.6k",
+      "url": "https://jooble.org/jdp/588263447004440827"
+    },
+    {
+      "id": "-3679827395807782967",
+      "title": "Senior Wireless Software Engineer (5G/6G Protocol Stack)",
+      "company": "Keysight Technologies",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-3679827395807782967"
+    },
+    {
+      "id": "-8492686602068156323",
+      "title": "Senior Software Engineer, GNN",
+      "company": "Nvidia",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-8492686602068156323"
+    },
+    {
+      "id": "-6831629453135982151",
+      "title": "Senior Software Engineer",
+      "company": "Renesas Electronics",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-6831629453135982151"
+    },
+    {
+      "id": "-3794989835337289681",
+      "title": "Senior Software Engineer",
+      "company": "eBay",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$118.8k - $205.6k",
+      "url": "https://jooble.org/jdp/-3794989835337289681"
+    },
+    {
+      "id": "-2659845247934348721",
+      "title": "Senior Software Engineer, Addressing Team",
+      "company": "Cloudflare, Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-2659845247934348721"
+    },
+    {
+      "id": "-1223636304106239936",
+      "title": "Senior Software Engineer",
+      "company": "Staffing Alliance",
+      "location": "Austin, TX",
+      "created": "2026-12-06T07:01:02.6458775+00:00",
+      "salary": "$165k - $235k",
+      "url": "https://jooble.org/jdp/-1223636304106239936"
+    },
+    {
+      "id": "-2663963269340224837",
+      "title": "Senior Software Engineer (CI)",
+      "company": "Electronic Arts",
+      "location": "Austin, TX",
+      "created": "2026-12-12T02:11:45.7418430+00:00",
+      "salary": "$141.4k - $204.4k",
+      "url": "https://jooble.org/jdp/-2663963269340224837"
+    },
+    {
+      "id": "-7624415195785583208",
+      "title": "Senior Software Engineer",
+      "company": "CoStar Group",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$131k - $170k",
+      "url": "https://jooble.org/jdp/-7624415195785583208"
+    },
+    {
+      "id": "4678093176540265768",
+      "title": "Senior Software Engineer - Mobile",
+      "company": "General Motors LLC",
+      "location": "Austin, TX",
+      "created": "2026-12-02T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/4678093176540265768"
+    },
+    {
+      "id": "-3902363305480033678",
+      "title": "Software Engineer - Senior",
+      "company": "Unknown",
+      "location": "Austin, TX",
+      "created": "2026-12-10T05:23:53.3437290+00:00",
+      "salary": "$129.6k - $233.3k",
+      "url": "https://jooble.org/jdp/-3902363305480033678"
+    },
+    {
+      "id": "-6467755512898287615",
+      "title": "Senior Software Engineer",
+      "company": "Q2",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-6467755512898287615"
+    },
+    {
+      "id": "1852227807643324478",
+      "title": "Senior Software Engineer",
+      "company": "2K",
+      "location": "Austin, TX",
+      "created": "2026-12-01T03:26:16.9830000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/1852227807643324478"
+    },
+    {
+      "id": "-3751362857127676559",
+      "title": "Senior Software Engineer",
+      "company": "Striveworks",
+      "location": "Austin, TX",
+      "created": "2026-12-01T03:38:15.2530000",
+      "salary": "$160k - $200k",
+      "url": "https://jooble.org/jdp/-3751362857127676559"
+    },
+    {
+      "id": "8191490733273438418",
+      "title": "Senior Software Engineer - Developer Experience",
+      "company": "Unknown",
+      "location": "Austin, TX",
+      "created": "2026-12-07T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/8191490733273438418"
+    },
+    {
+      "id": "-4026506983637942086",
+      "title": "Senior Software Engineer (US)",
+      "company": "VulnCheck",
+      "location": "Austin, TX",
+      "created": "2026-12-01T03:38:25.3030000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-4026506983637942086"
+    },
+    {
+      "id": "8590412382540430354",
+      "title": "Senior Software Engineer, Query Optimization",
+      "company": "MongoDB",
+      "location": "Austin, TX",
+      "created": "2026-11-20T03:44:47.9670000",
+      "salary": "$126k - $248k",
+      "url": "https://jooble.org/jdp/8590412382540430354"
+    },
+    {
+      "id": "-4977586957967565712",
+      "title": "Senior Software Engineer",
+      "company": "Emerson",
+      "location": "Austin, TX",
+      "created": "2026-12-03T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-4977586957967565712"
+    },
+    {
+      "id": "-2028554506915871604",
+      "title": "Senior Software Engineer",
+      "company": "Q2 Software, Inc.",
+      "location": "Austin, TX",
+      "created": "2026-12-04T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-2028554506915871604"
+    },
+    {
+      "id": "7044328444816005733",
+      "title": "Senior Software Engineer",
+      "company": "Vestwell",
+      "location": "Austin, TX",
+      "created": "2026-11-26T06:32:11.2470000",
+      "salary": "$145k - $160k",
+      "url": "https://jooble.org/jdp/7044328444816005733"
+    },
+    {
+      "id": "-1402016881802144394",
+      "title": "Senior Software Engineer",
+      "company": "Thales DIS USA, Inc.",
+      "location": "Austin, TX",
+      "created": "2026-12-03T00:00:00.0000000",
+      "salary": "$139.83k - $233.05k",
+      "url": "https://jooble.org/jdp/-1402016881802144394"
+    },
+    {
+      "id": "5708425629604785964",
+      "title": "Senior Software Engineer - Procore AI Experience",
+      "company": "Procore",
+      "location": "Austin, TX",
+      "created": "2026-12-06T03:15:23.9269295+00:00",
+      "salary": "$140.96k - $193.82k",
+      "url": "https://jooble.org/jdp/5708425629604785964"
+    },
+    {
+      "id": "-7291284562286544214",
+      "title": "Senior Software Engineer, AI Tooling",
+      "company": "Roku",
+      "location": "Austin, TX",
+      "created": "2026-11-28T11:15:32.7570000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-7291284562286544214"
+    },
+    {
+      "id": "-7656030143852267059",
+      "title": "Senior Software Engineer - Fullstack",
+      "company": "CesiumAstro",
+      "location": "Austin, TX",
+      "created": "2026-12-04T07:43:51.8146662+00:00",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-7656030143852267059"
+    },
+    {
+      "id": "6586404121812242712",
+      "title": "Senior Software Engineer, Android",
+      "company": "PayPal",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$130.5k - $193.6k",
+      "url": "https://jooble.org/jdp/6586404121812242712"
+    },
+    {
+      "id": "3050973515914603280",
+      "title": "Senior Software Engineer, Database Integration & Observability",
+      "company": "MongoDB",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$126k - $248k",
+      "url": "https://jooble.org/jdp/3050973515914603280"
+    },
+    {
+      "id": "1392818289735067598",
+      "title": "Senior Software Engineer, Apple Ads",
+      "company": "Apple Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/1392818289735067598"
+    },
+    {
+      "id": "-4349917849428845335",
+      "title": "Senior Software Engineer (iOS)",
+      "company": "PayPal",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$130.5k - $193.6k",
+      "url": "https://jooble.org/jdp/-4349917849428845335"
+    },
+    {
+      "id": "-6725266450220921480",
+      "title": "Senior Infrastructure Software Engineer (Austin, TX)",
+      "company": "exowatt",
+      "location": "Austin, TX",
+      "created": "2026-11-21T09:42:33.5730000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-6725266450220921480"
+    },
+    {
+      "id": "-4589863127961200627",
+      "title": "Senior Software Project Engineer",
+      "company": "CesiumAstro",
+      "location": "Austin, TX",
+      "created": "2026-12-09T07:41:37.3115754+00:00",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-4589863127961200627"
+    },
+    {
+      "id": "5476423758032766625",
+      "title": "Senior Software Engineer II, Ingestion Foundations Team",
+      "company": "Braze",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$156.36k - $279.96k",
+      "url": "https://jooble.org/jdp/5476423758032766625"
+    },
+    {
+      "id": "-5513463354296015154",
+      "title": "Senior Software Engineer, Distributed Databases",
+      "company": "Cloudflare, Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$194k - $266k",
+      "url": "https://jooble.org/jdp/-5513463354296015154"
+    },
+    {
+      "id": "-7545917027239280385",
+      "title": "Senior Principal Software Engineer",
+      "company": "Dell Technologies",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$200k - $275k",
+      "url": "https://jooble.org/jdp/-7545917027239280385"
+    },
+    {
+      "id": "9165633607806908235",
+      "title": "Senior Software Developer",
+      "company": "Oracle",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$79.8k - $178.1k",
+      "url": "https://jooble.org/jdp/9165633607806908235"
+    },
+    {
+      "id": "3719542432178517624",
+      "title": "Senior Principal Software Engineer",
+      "company": "Cadence Design Systems",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/3719542432178517624"
+    },
+    {
+      "id": "832783789595507319",
+      "title": "Senior Principal Software Engineer, Agentic AI Development",
+      "company": "Dell Technologies",
+      "location": "Round Rock, TX",
+      "created": "2026-12-12T01:41:31.5642841+00:00",
+      "salary": "$147.2k - $202.4k",
+      "url": "https://jooble.org/jdp/832783789595507319"
+    },
+    {
+      "id": "2497257471638840727",
+      "title": "Senior Software Developer, AI Infra Compute",
+      "company": "Oracle",
+      "location": "Austin, TX",
+      "created": "2026-12-13T01:15:42.4858309+00:00",
+      "salary": "$89.2k - $209.5k",
+      "url": "https://jooble.org/jdp/2497257471638840727"
+    },
+    {
+      "id": "-6186981608634622190",
+      "title": "Senior Software Engineer, Developer Advocacy, GenAi",
+      "company": "Apple Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-6186981608634622190"
+    },
+    {
+      "id": "-8883143066875790719",
+      "title": "Senior Software Engineer, AI Solutions Engineering, Enterprise Architecture",
+      "company": "Charles Schwab",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$155k - $195k",
+      "url": "https://jooble.org/jdp/-8883143066875790719"
+    },
+    {
+      "id": "-7734582481882339457",
+      "title": "Senior Full-Stack AI Product Engineer",
+      "company": "Zipporin",
+      "location": "Austin, TX",
+      "created": "2026-12-09T01:38:05.8525500+00:00",
+      "salary": "$79 - $106 per hour",
+      "url": "https://jooble.org/jdp/-7734582481882339457"
+    },
+    {
+      "id": "6536705332223724218",
+      "title": "Senior Full Stack Java Engineer",
+      "company": "Tektend LLC",
+      "location": "Austin, TX",
+      "created": "2026-12-04T03:36:09.6330000",
+      "salary": "$70 - $89 per hour",
+      "url": "https://jooble.org/jdp/6536705332223724218"
+    },
+    {
+      "id": "6290711237174532354",
+      "title": "Senior Software Engineer, Java & API Security",
+      "company": "Charles Schwab",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$120k - $134k",
+      "url": "https://jooble.org/jdp/6290711237174532354"
+    },
+    {
+      "id": "-7590336718448256072",
+      "title": "Senior Java Software Engineer",
+      "company": "Charles Schwab",
+      "location": "Austin, TX",
+      "created": "2026-12-13T01:15:38.6896458+00:00",
+      "salary": "$145k - $173k",
+      "url": "https://jooble.org/jdp/-7590336718448256072"
+    },
+    {
+      "id": "8344989266793543451",
+      "title": "Senior Software Engineer I, Core Objects",
+      "company": "Braze",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$128.84k - $232.2k",
+      "url": "https://jooble.org/jdp/8344989266793543451"
+    },
+    {
+      "id": "-632109873281091186",
+      "title": "Senior/Staff Software Engineer - Localization & Mapping",
+      "company": "Avride",
+      "location": "Austin, TX",
+      "created": "2026-12-01T03:41:00.1870000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-632109873281091186"
+    },
+    {
+      "id": "-3382288593253356518",
+      "title": "Senior Full Stack Python Engineer",
+      "company": "VYNYL",
+      "location": "Austin, TX",
+      "created": "2026-11-29T00:00:00.0000000",
+      "salary": "$140k",
+      "url": "https://jooble.org/jdp/-3382288593253356518"
+    },
+    {
+      "id": "-6097225211888897406",
+      "title": "Senior Full Stack Engineer",
+      "company": "ShyftOff",
+      "location": "Austin, TX",
+      "created": "2026-12-01T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-6097225211888897406"
+    },
+    {
+      "id": "4596448264734667071",
+      "title": "Senior Full Stack Web Engineer, Retail & Marcom Engineering",
+      "company": "Apple Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/4596448264734667071"
+    },
+    {
+      "id": "-2715200700239745112",
+      "title": "Senior Full Stack Engineer",
+      "company": "Setpoint",
+      "location": "Austin, TX",
+      "created": "2026-12-01T03:26:22.0930000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-2715200700239745112"
+    },
+    {
+      "id": "6631173831808564024",
+      "title": "Senior Full-Stack Java Engineer (CX domain)",
+      "company": "Miratech",
+      "location": "Austin, TX",
+      "created": "2026-11-26T21:31:17.9100000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/6631173831808564024"
+    },
+    {
+      "id": "-4897960553405034130",
+      "title": "Senior Python Full Stack Engineer (Python, React, Kubernetes)",
+      "company": "Artech LLC",
+      "location": "Austin, TX",
+      "created": "2026-11-27T00:00:00.0000000",
+      "salary": "$52 per hour",
+      "url": "https://jooble.org/jdp/-4897960553405034130"
+    },
+    {
+      "id": "-2811883627084599952",
+      "title": "Senior Full Stack AI/ML Engineer",
+      "company": "LPL Financial",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-2811883627084599952"
+    },
+    {
+      "id": "-1673930236216355547",
+      "title": "Senior Full Stack .NET Engineer, Team Lead",
+      "company": "Charles Schwab",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$150.6k - $175k",
+      "url": "https://jooble.org/jdp/-1673930236216355547"
+    },
+    {
+      "id": "-8955437673082375071",
+      "title": "Sr. Full-Stack Engineer",
+      "company": "Rockstar",
+      "location": "Austin, TX",
+      "created": "2026-11-18T00:07:04.0270000",
+      "salary": "$1,700 per month",
+      "url": "https://jooble.org/jdp/-8955437673082375071"
+    },
+    {
+      "id": "4593935706514350472",
+      "title": "Sr. Full-Stack Engineer, Ledger & Financial Systems",
+      "company": "Rockstar",
+      "location": "Austin, TX",
+      "created": "2026-11-18T00:07:04.2030000",
+      "salary": "$1,700 per month",
+      "url": "https://jooble.org/jdp/4593935706514350472"
+    },
+    {
+      "id": "-4022423393952227288",
+      "title": "Full-Stack Engineer w/ AI",
+      "company": "Shree Narayani Networking Solutions Pvt Ltd",
+      "location": "Austin, TX",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-4022423393952227288"
+    },
+    {
+      "id": "-8670982994087086283",
+      "title": "Full Stack Engineer",
+      "company": "sonarsource",
+      "location": "Austin, TX",
+      "created": "2026-12-03T09:51:58.7270000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-8670982994087086283"
+    },
+    {
+      "id": "-9217089631839308781",
+      "title": "Full Stack Engineer",
+      "company": "Saronic Technologies",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-9217089631839308781"
+    },
+    {
+      "id": "420502670738422226",
+      "title": "Full Stack Engineer, Mobile",
+      "company": "Shift Robotics",
+      "location": "Austin, TX",
+      "created": "2026-11-17T23:51:38.7530000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/420502670738422226"
+    },
+    {
+      "id": "1400706569723446513",
+      "title": "Senior Backend Engineer",
+      "company": "Delan Associates, Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-01T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/1400706569723446513"
+    },
+    {
+      "id": "-4220498750127608395",
+      "title": "Full Stack Software Engineer, Growth",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "created": "2026-12-04T06:58:39.9430000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-4220498750127608395"
+    },
+    {
+      "id": "-5152584337041695276",
+      "title": "Full-Stack Software Engineer",
+      "company": "Shree Narayani Networking Solutions Pvt Ltd",
+      "location": "Austin, TX",
+      "created": "2026-12-09T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-5152584337041695276"
+    },
+    {
+      "id": "-5384812528472373401",
+      "title": "Senior Backend Engineer",
+      "company": "Vay",
+      "location": "Austin, TX",
+      "created": "2026-12-12T01:48:40.7952288+00:00",
+      "salary": "$10 per hour",
+      "url": "https://jooble.org/jdp/-5384812528472373401"
+    },
+    {
+      "id": "-3267760815548741889",
+      "title": "Full-Stack/iOS Engineer (iOS + Backend)",
+      "company": "Apple Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-3267760815548741889"
+    },
+    {
+      "id": "4406876494263149833",
+      "title": "Full Stack Software Engineer, Core Experience",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "created": "2026-12-04T06:58:39.9300000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/4406876494263149833"
+    },
+    {
+      "id": "7778489057389455447",
+      "title": "Full Stack Software Engineer, Infrastructure Services",
+      "company": "Apple Inc",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/7778489057389455447"
+    },
+    {
+      "id": "-4309619309176512029",
+      "title": "Full-Stack Engineer - Multi-Agent Systems for Government | Austin, TX",
+      "company": "RnB Consultancy",
+      "location": "Austin, TX",
+      "created": "2026-11-27T00:00:00.0000000",
+      "salary": "$150k",
+      "url": "https://jooble.org/jdp/-4309619309176512029"
+    },
+    {
+      "id": "-5913933184083323984",
+      "title": "Full-Stack Software Engineer",
+      "company": "TerraFirma-Inc",
+      "location": "Austin, TX",
+      "created": "2026-11-18T06:59:39.8470000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/-5913933184083323984"
+    },
+    {
+      "id": "-590451519451201487",
+      "title": "Full Stack Platform Engineer",
+      "company": "eBay",
+      "location": "Austin, TX",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": "$98k - $173.6k",
+      "url": "https://jooble.org/jdp/-590451519451201487"
+    },
+    {
+      "id": "7885787922278246852",
+      "title": "Senior Software Engineer, Backend",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "created": "2026-12-09T04:58:41.5777366+00:00",
+      "salary": null,
+      "url": "https://jooble.org/jdp/7885787922278246852"
+    },
+    {
+      "id": "-1941805197570659732",
+      "title": "Senior Software Engineer, Backend (Golang)",
+      "company": "Procore",
+      "location": "Austin, TX",
+      "created": "2026-11-26T00:00:00.0000000",
+      "salary": "$140.96k",
+      "url": "https://jooble.org/jdp/-1941805197570659732"
+    },
+    {
+      "id": "6157417695543550967",
+      "title": "Senior Backend Cloud Engineer",
+      "company": "Halcyon",
+      "location": "Austin, TX",
+      "created": "2026-12-01T03:38:23.1370000",
+      "salary": "$140k - $200k",
+      "url": "https://jooble.org/jdp/6157417695543550967"
+    },
+    {
+      "id": "-3384954239613519514",
+      "title": "Sr. Backend Engineer, AutoScaling & Balancing, NG-SIEM (Hybrid)",
+      "company": "CrowdStrike, Inc.",
+      "location": "Austin, TX",
+      "created": "2026-12-03T00:00:00.0000000",
+      "salary": "$140k - $220k",
+      "url": "https://jooble.org/jdp/-3384954239613519514"
+    },
+    {
+      "id": "5639989358704114180",
+      "title": "Labeling Backend Software Engineer",
+      "company": "Avride",
+      "location": "Austin, TX",
+      "created": "2026-11-24T03:20:41.3730000",
+      "salary": null,
+      "url": "https://jooble.org/jdp/5639989358704114180"
+    },
+    {
+      "id": "4186046284146927932",
+      "title": "Backend Software Engineer",
+      "company": "Self Financial",
+      "location": "Austin, TX",
+      "created": "2026-12-09T01:55:41.2866024+00:00",
+      "salary": "$125k - $155k",
+      "url": "https://jooble.org/jdp/4186046284146927932"
+    }
+  ],
+  "degraded": false
+}

@@ -1,0 +1,26 @@
+sequenceDiagram
+    participant U as User (web UI)
+    participant A as FastAPI
+    participant G as LangGraph (thread_id = run id)
+    participant L as Nemotron
+    participant J as Jooble
+    U->>A: POST /api/runs {"Engineer, Texas"}
+    A->>G: stream(initial_state) in a worker thread
+    G->>L: intake (structured output)
+    L-->>G: role vague, location vague, level missing + questions
+    G-->>A: interrupt #1 (clarify)
+    A-->>U: status needs_input + questions
+    U->>A: POST /resume {"answers": {...}}
+    A->>G: Command(resume=answers), same thread_id
+    G->>L: intake again (re-checks every answer)
+    G->>L: plan_search
+    G-->>A: interrupt #2 (review_plan)
+    U->>A: POST /resume {"approved": true}
+    G->>L: fetch_postings: tool calls
+    G->>J: search_jobs × N
+    loop until every ad is analysed
+        G->>L: analyse_batch
+    end
+    G->>L: aggregate, write_brief
+    G-->>A: brief JSON + Markdown
+    A-->>U: status done

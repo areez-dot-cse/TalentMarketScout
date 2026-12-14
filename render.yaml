@@ -1,0 +1,16 @@
+# Render Blueprint: one free Docker web service (UI + API).
+# Secrets are marked sync: false, so Render asks for them in the dashboard and they never live in the repo.
+services:
+  - type: web
+    name: talent-market-scout
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: JOOBLE_KEY_US
+        sync: false
+      - key: JOOBLE_KEY_IN
+        sync: false

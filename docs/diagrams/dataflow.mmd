@@ -1,0 +1,28 @@
+flowchart TD
+    raw["raw_input<br/>'Engineer, Texas'"] --> intake
+    qa["qa_log<br/>(answers from pause 1)"] --> intake
+    prefs[("Store: prefs<br/>currency")] -.-> intake
+    intake["intake"] --> req["request: HiringRequest<br/>role · location · country · level<br/>+ grounded optional details"]
+    req --> plan_search["plan_search"] --> plan["plan: SearchPlan<br/>titles · where · days · excludes · levels"]
+    plan --> review["review_plan<br/>(user may edit)"] --> plan2["plan (approved)"]
+    plan2 --> fetch["fetch_postings<br/>LLM → search_jobs calls"]
+    jooble[("Jooble API")] --> fetch
+    fetch --> postings["postings: list[Posting]<br/>deduped · relevant · pay parsed"]
+    postings -->|"&lt; 30"| broaden["broaden_search"] -->|"wider plan"| fetch
+    postings --> analyse["analyse_batch (loop)<br/>cursor · token budget"]
+    analyse --> br["batch_results<br/>relevant · level · skills per ad"]
+    br --> aggregate["aggregate"]
+    postings --> aggregate
+    aggregate --> stats["stats: MarketStats<br/>all numbers, in Python"]
+    stats --> facts["build_facts()<br/>numbered facts + n + ids"]
+    facts --> write["write_brief<br/>LLM words + code checks"]
+    stats --> write
+    write --> brief["brief: MarketBrief"]
+    brief --> json["brief.json"]
+    brief --> md["brief.md<br/>render_markdown()"]
+    brief --> ui["React UI"]
+
+    classDef data fill:#fff5db,stroke:#9a6700,color:#1f2433
+    classDef ext fill:#e8f7ee,stroke:#15803d,color:#1f2433
+    class raw,qa,req,plan,plan2,postings,br,stats,facts,brief data
+    class jooble,prefs ext

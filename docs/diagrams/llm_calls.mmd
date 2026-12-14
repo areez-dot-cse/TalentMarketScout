@@ -1,0 +1,11 @@
+flowchart LR
+    subgraph calls["Every LLM call (one model: Nemotron 3.5 Super)"]
+        direction TB
+        i["intake<br/>structured → IntakeAssessment<br/>thinking ON"]
+        p["plan_search<br/>structured → SearchPlanDraft<br/>thinking OFF"]
+        f["fetch_postings<br/>tool calling → search_jobs<br/>thinking OFF"]
+        a["analyse_batch (× batches)<br/>structured → BatchAnalysis<br/>thinking OFF"]
+        g["aggregate<br/>structured → SkillGroups<br/>thinking OFF"]
+        w["write_brief<br/>structured → BriefDraft<br/>thinking ON"]
+    end
+    calls --> s["llm.structured_call / tool_call<br/>rate limiter 0.5 req/s · temperature 0.3<br/>client retries 429 · 5xx · timeouts<br/>schema errors fed back, 2 retries"]

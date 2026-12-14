@@ -1,0 +1,597 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore, India",
+  "seniority": "senior",
+  "generated_at": "2026-12-14 02:29 UTC",
+  "summary": "Many employers are hiring senior data analysts in Bangalore. No salary details appear in the ads, so strong job ads and clear pay offers will help you win. SQL and Python are the skills most often named.",
+  "key_numbers": [
+    {
+      "label": "Job ads found",
+      "value": "51",
+      "detail": "from the last 30 days"
+    },
+    {
+      "label": "Employers hiring",
+      "value": "47",
+      "detail": ""
+    },
+    {
+      "label": "Posted this week",
+      "value": "47%",
+      "detail": "typical ad is 8 days old"
+    },
+    {
+      "label": "Ads listing pay",
+      "value": "0 of 51",
+      "detail": "too few to show typical pay"
+    },
+    {
+      "label": "Most named skill",
+      "value": "SQL",
+      "detail": "in 7 of 51 ads"
+    }
+  ],
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "22 job ads do not state the senior level.",
+      "postings_behind": 51,
+      "confidence": "High",
+      "evidence_ids": [
+        "3949957844288463931",
+        "3307511062450636681",
+        "-3392786436655040218",
+        "-2313265691141325816",
+        "4151239988325525895"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "4 employers each post 2 job ads, the most of any firm.",
+      "postings_behind": 51,
+      "confidence": "High",
+      "evidence_ids": [
+        "-8601032891629046685",
+        "-1293415231740873838",
+        "-8049460605049245203",
+        "-8654057155745054774",
+        "-6199045109618358718"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "0 job ads list a usable salary.",
+      "postings_behind": 51,
+      "confidence": "High",
+      "evidence_ids": [
+        "3949957844288463931",
+        "3307511062450636681",
+        "-3392786436655040218",
+        "-2313265691141325816",
+        "4151239988325525895"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "Only 17 job ads name a specific skill or tool.",
+      "postings_behind": 51,
+      "confidence": "High",
+      "evidence_ids": [
+        "3949957844288463931",
+        "3307511062450636681",
+        "-3392786436655040218",
+        "-2313265691141325816",
+        "4151239988325525895"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "SQL appears in 7 job ads, more than any other skill.",
+      "postings_behind": 51,
+      "confidence": "High",
+      "evidence_ids": [
+        "3949957844288463931",
+        "-3392786436655040218",
+        "-8601032891629046685"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Senior Data Analyst",
+    "salary_band": {
+      "low": null,
+      "high": null,
+      "currency": "INR",
+      "period": "annual",
+      "basis": "Too few ads list a salary to suggest a range (0 ads)"
+    },
+    "lead_skills": [
+      "SQL",
+      "Python"
+    ],
+    "rationale": "High employer count with no salary transparency means differentiation through ad quality and pay clarity is critical."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "47 employers are active with 51 recent senior ads, no salaries are listed, and skill requirements are rarely specified, so pay and ad quality will decide conversions."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 67,
+    "postings_analysed": 51,
+    "search_attempts": [
+      "Searched for Senior Data Analyst, Sr Data Analyst, Data Analyst III in Bangalore, ads from the last 30 days",
+      "Search 1: 67 matching ads found"
+    ],
+    "assumptions": [
+      "Pay is shown in INR, the local currency",
+      "You did not say remote, hybrid or office, so all of them were included",
+      "You did not say permanent or contract, so both were included",
+      "22 ads did not say the level and were kept; 10 ads for other levels were left out"
+    ],
+    "errors": []
+  },
+  "currency_note": null,
+  "evidence": [
+    {
+      "id": "3949957844288463931",
+      "title": "Senior Data Analyst",
+      "company": "Exl",
+      "location": "Bangalore",
+      "created": "2026-12-01T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/3949957844288463931"
+    },
+    {
+      "id": "3307511062450636681",
+      "title": "Senior Data Analyst",
+      "company": "Eurofins",
+      "location": "Bangalore",
+      "created": "2026-12-04T18:08:36.1158415+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/3307511062450636681"
+    },
+    {
+      "id": "-3392786436655040218",
+      "title": "Senior Data Analyst",
+      "company": "artech",
+      "location": "Bangalore",
+      "created": "2026-12-03T06:26:36.2893995+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-3392786436655040218"
+    },
+    {
+      "id": "-2313265691141325816",
+      "title": "Senior Data analyst optimization",
+      "company": "CareerNet",
+      "location": "Bangalore",
+      "created": "2026-12-10T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-2313265691141325816"
+    },
+    {
+      "id": "4151239988325525895",
+      "title": "Senior Data Analyst (SDA)",
+      "company": "Mopidy",
+      "location": "Bangalore",
+      "created": "2026-12-02T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/4151239988325525895"
+    },
+    {
+      "id": "-8601032891629046685",
+      "title": "Senior Data Analyst - - GCP Big query",
+      "company": "Capco",
+      "location": "Bangalore",
+      "created": "2026-12-03T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-8601032891629046685"
+    },
+    {
+      "id": "-1293415231740873838",
+      "title": "Senior Data Analyst",
+      "company": "Capco",
+      "location": "Bangalore",
+      "created": "2026-12-04T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-1293415231740873838"
+    },
+    {
+      "id": "-7668888978001561020",
+      "title": "Senior Data Analyst",
+      "company": "Unisys",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-7668888978001561020"
+    },
+    {
+      "id": "-924535453009487990",
+      "title": "Senior Data Analyst",
+      "company": "Masai School",
+      "location": "Bangalore",
+      "created": "2026-11-19T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-924535453009487990"
+    },
+    {
+      "id": "-8049460605049245203",
+      "title": "Senior Data Analyst",
+      "company": "Fam",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-8049460605049245203"
+    },
+    {
+      "id": "5831489601854182631",
+      "title": "Senior Data Analyst",
+      "company": "Wasatch Property Management (Regalix)",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/5831489601854182631"
+    },
+    {
+      "id": "-6199045109618358718",
+      "title": "Senior Data Analyst",
+      "company": "Target",
+      "location": "Bangalore",
+      "created": "2026-12-02T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-6199045109618358718"
+    },
+    {
+      "id": "6589811812169247462",
+      "title": "Senior Data Analyst",
+      "company": "Ecolab",
+      "location": "Bangalore",
+      "created": "2026-12-01T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/6589811812169247462"
+    },
+    {
+      "id": "-6040337485091015717",
+      "title": "Senior Data Analyst - CSA",
+      "company": "PIVOTROOTS",
+      "location": "Bangalore",
+      "created": "2026-12-04T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-6040337485091015717"
+    },
+    {
+      "id": "914095137830332667",
+      "title": "Senior Data Analyst",
+      "company": "1072-28 Target India (Non-USA)",
+      "location": "Bangalore",
+      "created": "2026-11-30T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/914095137830332667"
+    },
+    {
+      "id": "-4560039450868981563",
+      "title": "Senior Data Analyst",
+      "company": "Masai",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-4560039450868981563"
+    },
+    {
+      "id": "1162459278087299058",
+      "title": "Senior Data Analyst",
+      "company": "kamakhya analytics private limited",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/1162459278087299058"
+    },
+    {
+      "id": "868896497129887391",
+      "title": "Senior Data Analyst",
+      "company": "Responsive",
+      "location": "Bangalore",
+      "created": "2026-12-06T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/868896497129887391"
+    },
+    {
+      "id": "5702127876963248718",
+      "title": "Senior Growth Analyst / Senior Data Analyst",
+      "company": "Game Companies",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/5702127876963248718"
+    },
+    {
+      "id": "2065145785387937987",
+      "title": "Senior Data Analyst",
+      "company": "Microchip Technology",
+      "location": "Bangalore",
+      "created": "2026-11-19T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/2065145785387937987"
+    },
+    {
+      "id": "3484406834276082472",
+      "title": "Senior Data Analyst",
+      "company": "Smiths Detection",
+      "location": "Bangalore",
+      "created": "2026-12-09T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/3484406834276082472"
+    },
+    {
+      "id": "-5833997114708744827",
+      "title": "Senior Data Analyst",
+      "company": "Ujjivan Financial Services",
+      "location": "Bangalore",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-5833997114708744827"
+    },
+    {
+      "id": "-5780046895695731299",
+      "title": "Senior Data Analyst",
+      "company": "delta technology hub",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-5780046895695731299"
+    },
+    {
+      "id": "3459787286544273473",
+      "title": "Senior Data Analyst",
+      "company": "Narayana Health",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/3459787286544273473"
+    },
+    {
+      "id": "-6841585002448884699",
+      "title": "Senior Data Analyst",
+      "company": "Noora Health",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-6841585002448884699"
+    },
+    {
+      "id": "6013710954656642573",
+      "title": "Senior Data Analyst II",
+      "company": "Relx",
+      "location": "Bangalore",
+      "created": "2026-11-22T11:53:59.4764562+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/6013710954656642573"
+    },
+    {
+      "id": "-444378297478578863",
+      "title": "Senior MDM Product Data Analyst (Bangalore, in-person)",
+      "company": "Everpure",
+      "location": "Bangalore",
+      "created": "2026-11-28T11:27:59.9214146+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-444378297478578863"
+    },
+    {
+      "id": "-5049854062581170338",
+      "title": "Senior Data Science Analyst",
+      "company": "Xometry",
+      "location": "Bangalore",
+      "created": "2026-11-28T08:16:04.0361058+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-5049854062581170338"
+    },
+    {
+      "id": "-2280817717965238864",
+      "title": "Senior Data Analyst - AI & Automation",
+      "company": "QualityAI",
+      "location": "Bangalore",
+      "created": "2026-11-28T08:15:04.4998104+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-2280817717965238864"
+    },
+    {
+      "id": "-7415340577859847702",
+      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+      "company": "Euromonitor",
+      "location": "Bangalore",
+      "created": "2026-12-07T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-7415340577859847702"
+    },
+    {
+      "id": "-7081622943908865253",
+      "title": "Sr. Data Analyst - Qliksense Job",
+      "company": "Yash Technologies",
+      "location": "Bangalore",
+      "created": "2026-11-16T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-7081622943908865253"
+    },
+    {
+      "id": "4170760506053921683",
+      "title": "Sr. Data Analyst 4B",
+      "company": "Genpact",
+      "location": "Bangalore",
+      "created": "2026-12-09T23:00:39.0765903+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/4170760506053921683"
+    },
+    {
+      "id": "1102143695992706930",
+      "title": "Sr. Data Analyst",
+      "company": "time hack consulting",
+      "location": "Bangalore",
+      "created": "2026-12-04T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/1102143695992706930"
+    },
+    {
+      "id": "-3782248855073870578",
+      "title": "Sr. Data Analyst 4B",
+      "company": "Genpact India Pvt. Ltd.",
+      "location": "Bangalore",
+      "created": "2026-12-09T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-3782248855073870578"
+    },
+    {
+      "id": "-7702858073588930416",
+      "title": "Clinical Data Svs Sr Analyst",
+      "company": "Accenture",
+      "location": "Bangalore",
+      "created": "2026-12-09T23:00:40.7063925+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-7702858073588930416"
+    },
+    {
+      "id": "2820799185004654222",
+      "title": "Clinical Data Svs Sr Analyst",
+      "company": "Acc Sol Pvt Ltd Company",
+      "location": "Bangalore",
+      "created": "2026-12-03T16:50:40.5754562+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/2820799185004654222"
+    },
+    {
+      "id": "-8550976797203669053",
+      "title": "Research Data - Analyst / Sr Analyst",
+      "company": "isg (information services group)",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-8550976797203669053"
+    },
+    {
+      "id": "4999794629241943985",
+      "title": "Sr. Data Research Analyst II",
+      "company": "RELX",
+      "location": "Bangalore",
+      "created": "2026-12-01T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/4999794629241943985"
+    },
+    {
+      "id": "4745922419231850328",
+      "title": "Test Data Management-Sr Analyst-AVP",
+      "company": "Talent HR Networks Private Limited",
+      "location": "Bangalore",
+      "created": "2026-12-11T08:26:56.4830000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/4745922419231850328"
+    },
+    {
+      "id": "-1230882015661880538",
+      "title": "Product and Data Analyst",
+      "company": "StockGro",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-1230882015661880538"
+    },
+    {
+      "id": "-5148899991453315474",
+      "title": "Data Analyst - Digital Products",
+      "company": "honda digital innovation, india",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-5148899991453315474"
+    },
+    {
+      "id": "-8654057155745054774",
+      "title": "Data Analyst",
+      "company": "Fam",
+      "location": "Bangalore",
+      "created": "2026-12-08T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-8654057155745054774"
+    },
+    {
+      "id": "6435076358696134218",
+      "title": "Data Analyst",
+      "company": "Gururo",
+      "location": "Bangalore",
+      "created": "2026-11-19T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/6435076358696134218"
+    },
+    {
+      "id": "9005993662643961851",
+      "title": "Data Analyst",
+      "company": "Cisco",
+      "location": "Bangalore",
+      "created": "2026-12-12T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/9005993662643961851"
+    },
+    {
+      "id": "-6369838683837550924",
+      "title": "Data Analyst - Databricks Job",
+      "company": "Yash Technologies",
+      "location": "Bangalore",
+      "created": "2026-12-10T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-6369838683837550924"
+    },
+    {
+      "id": "5161810222179578753",
+      "title": "Data Expert/Data Analyst",
+      "company": "Randstad",
+      "location": "Bangalore",
+      "created": "2026-12-05T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/5161810222179578753"
+    },
+    {
+      "id": "1624514385426474122",
+      "title": "L4-Data Analyst-CRL",
+      "company": "Sutherland",
+      "location": "Bangalore",
+      "created": "2026-11-25T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/1624514385426474122"
+    },
+    {
+      "id": "-5464932175061162962",
+      "title": "Data Analyst",
+      "company": "Target",
+      "location": "Bangalore",
+      "created": "2026-12-12T11:53:56.0438554+00:00",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-5464932175061162962"
+    },
+    {
+      "id": "-3447569144244884070",
+      "title": "Data Analyst PySpark",
+      "company": "Recro",
+      "location": "Bangalore",
+      "created": "2026-12-04T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/-3447569144244884070"
+    },
+    {
+      "id": "3409504579032486747",
+      "title": "Data Analyst",
+      "company": "21K School",
+      "location": "Bangalore",
+      "created": "2026-12-02T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/3409504579032486747"
+    },
+    {
+      "id": "3891266934454618060",
+      "title": "ISC C-BOM Data Analyst",
+      "company": "Alstom",
+      "location": "Bangalore",
+      "created": "2026-12-09T00:00:00.0000000",
+      "salary": null,
+      "url": "https://in.jooble.org/jdp/3891266934454618060"
+    }
+  ],
+  "degraded": false
+}

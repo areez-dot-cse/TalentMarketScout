@@ -1,0 +1,17 @@
+flowchart TD
+    S["MarketStats"] --> F["build_facts()<br/>key → statement · n · evidence ids"]
+    S --> K["_key_numbers()<br/>headline tiles (code only)"]
+    F --> L["LLM: BriefDraft<br/>summary · insights + fact_keys<br/>title · lead skills · outlook"]
+    L --> P["_plain(): strip fact keys,<br/>_digits(): words → digits"]
+    P --> C1{"supported()?<br/>every number is in the facts"}
+    C1 -->|no| D1["insight dropped /<br/>summary → template<br/>(logged)"]
+    C1 -->|yes| C2{"repeats another insight<br/>or a headline tile?"}
+    C2 -->|yes| D2["skipped"]
+    C2 -->|no| C3["n = min(n of cited facts)<br/>confidence: ≥30 High · ≥10 Medium · else Low"]
+    C3 --> C4["top up: demand, pay and<br/>skills always covered"]
+    C4 --> M["MarketBrief"]
+    L --> T["_job_title(): must read<br/>like this role's title"] --> M
+    L --> LS["lead skills: named in<br/>≥ 3 ads only"] --> M
+    S --> B["recommended_band():<br/>≥ 5 salaries · Favourable P25–P75<br/>else median–P75"] --> M
+    K --> M
+    M --> R["render_markdown() · JSON · UI"]

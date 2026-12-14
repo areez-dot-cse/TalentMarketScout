@@ -1,0 +1,22 @@
+flowchart LR
+    subgraph browser["Browser"]
+        ls["localStorage<br/>scout_user_id (anonymous)"]
+        hash["URL #run=&lt;id&gt;<br/>survives a refresh"]
+    end
+    subgraph server["Server process (lost on restart)"]
+        runs["API RUNS dict<br/>progress · pause · brief<br/>pruned after 6 h"]
+        cp["MemorySaver checkpoints<br/>full ScoutState per step<br/>keyed by thread_id = run id"]
+    end
+    subgraph disk["Server disk"]
+        db[("data/scout.db · SqliteStore<br/>('prefs', user_id) → {currency}<br/>reset on Render redeploy")]
+        cache[(".cache/jooble/*.json<br/>only if JOBS_CACHE=1 (dev)")]
+    end
+    subgraph secrets["Secrets (never in git)"]
+        env[".env locally ·<br/>Render env vars in production"]
+    end
+    subgraph repo["Repository"]
+        samples["samples/ · brief.json · brief.md · transcript.md"]
+    end
+    ls --> runs
+    runs --> cp
+    cp --> db

@@ -1,0 +1,14 @@
+flowchart LR
+    U["Recruiter<br/>(browser)"] --> UI["React UI<br/>request · questions · plan · brief"]
+    C["CLI<br/>scout 'Engineer, Texas'"] --> G
+    UI -->|"POST /api/runs<br/>GET /api/runs/{id}<br/>POST .../resume"| API["FastAPI<br/>background thread per run"]
+    API --> G["LangGraph StateGraph<br/>9 nodes · 3 routers · 2 pauses"]
+    G <--> CP[("MemorySaver<br/>checkpointer<br/>(paused runs)")]
+    G <--> ST[("SqliteStore<br/>user preferences<br/>e.g. currency")]
+    G -->|"structured output<br/>+ tool calling"| LLM["NVIDIA Nemotron 3.5 Super<br/>free endpoint"]
+    G -->|"search_jobs @tool"| J["Jooble API<br/>one key per country"]
+
+    classDef ext fill:#eef0ff,stroke:#4f46e5,color:#1f2433
+    classDef store fill:#e8f7ee,stroke:#15803d,color:#1f2433
+    class LLM,J ext
+    class CP,ST store

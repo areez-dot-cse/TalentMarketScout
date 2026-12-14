@@ -1,0 +1,23 @@
+flowchart TD
+    S([Start]) --> intake["<b>intake</b><br/>LLM reads request + every answer<br/>code checks it"]
+    intake -->|"role, place or level unclear"| clarify["<b>clarify</b><br/>⏸ PAUSE 1 · interrupt()<br/>1–3 questions"]
+    clarify -->|"Command(resume=answers)"| intake
+    intake -->|clear| plan_search["<b>plan_search</b><br/>title variants, filters"]
+    intake -->|"still no role / country<br/>after 3 rounds"| write_brief
+    plan_search --> review_plan["<b>review_plan</b><br/>⏸ PAUSE 2 · approve or edit"]
+    review_plan --> fetch_postings["<b>fetch_postings</b><br/>LLM calls search_jobs @tool<br/>dedupe + relevance"]
+    fetch_postings -->|"&lt; 30 ads and retries left"| broaden_search["<b>broaden_search</b><br/>older ads → whole country<br/>(max 2 retries)"]
+    broaden_search --> fetch_postings
+    fetch_postings -->|"0 ads after retries"| write_brief
+    fetch_postings -->|enough| analyse_batch["<b>analyse_batch</b><br/>one token-budgeted batch<br/>per pass"]
+    analyse_batch -->|"ads left"| analyse_batch
+    analyse_batch -->|done| aggregate["<b>aggregate</b><br/>merge skill names<br/>all numbers in Python"]
+    aggregate --> write_brief["<b>write_brief</b><br/>LLM words + code checks<br/>JSON + Markdown"]
+    write_brief --> E([End])
+
+    classDef pause fill:#fff5db,stroke:#9a6700,color:#1f2433
+    classDef llm fill:#eef0ff,stroke:#4f46e5,color:#1f2433
+    classDef code fill:#e8f7ee,stroke:#15803d,color:#1f2433
+    class clarify,review_plan pause
+    class intake,plan_search,fetch_postings,analyse_batch,write_brief llm
+    class broaden_search,aggregate code
