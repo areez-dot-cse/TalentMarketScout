@@ -10,7 +10,7 @@ It asks only what it must. It searches live job ads with LLM tool calling, and *
 
 | | |
 |---|---|
-| **Live demo** | "" (the free server can take about 1 minute to wake up) |
+| **Live demo** | https://talentmarketscout-es5w.onrender.com/ (the free server can take about 1 minute to wake up) |
 | **Sample runs** | [clear: Senior Data Analyst, Bangalore](samples/clear_senior-data-analyst-bangalore/brief.md) · [ambiguous: Engineer, Texas](samples/ambiguous_engineer-texas/brief.md) |
 | **Write-up (1 page)** | [docs/WRITEUP.md](docs/WRITEUP.md) |
 | **Architecture and state, in depth** | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |

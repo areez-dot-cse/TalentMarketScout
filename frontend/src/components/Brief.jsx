@@ -94,7 +94,7 @@ export default function Brief({ brief, markdown }) {
           ))}
         </tbody>
       </table>
-      <p className="muted small">How sure: High = based on 30 or more ads, Medium = 10 to 29, Low = fewer than 10.</p>
+      <p className="muted small">Confidence: High = based on 30 or more ads, Medium = 10 to 29, Low = fewer than 10.</p>
 
       <h3>Recommendations</h3>
       <dl className="recs">
