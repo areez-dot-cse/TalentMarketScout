@@ -159,46 +159,149 @@ More detail, including what each node reads and writes, is in [docs/ARCHITECTURE
 
 ## Run it yourself
 
-You need **Python 3.10+**, plus **Node 20+** only for building the web UI. You also need free keys:
-- **NVIDIA:** [build.nvidia.com](https://build.nvidia.com). Sign in, open any model and click *Get API Key*; the key starts with `nvapi-` and works for every model.
-- **Jooble:** fill in the short form at [jooble.org/api/about](https://jooble.org/api/about) for the US and [in.jooble.org/api/about](https://in.jooble.org/api/about) for India. The key arrives by email.
+You can run the project locally on **Windows, macOS or Linux**. Run the commands from the repository root unless a step says otherwise.
+
+### Prerequisites
+
+- **Python 3.10 or newer.** Python 3.12 is a good choice and matches the version used by the Docker image.
+- **Git**, to clone the repository.
+- **Node.js 20+ and npm**, only if you want to build and run the web UI locally. The CLI and tests do not require Node.js.
+- Free API keys for live agent runs:
+  - **NVIDIA:** [build.nvidia.com](https://build.nvidia.com). Sign in, open any model and click *Get API Key*; the key starts with `nvapi-` and works for every model.
+  - **Jooble:** fill in the short form at [jooble.org/api/about](https://jooble.org/api/about) for the US and [in.jooble.org/api/about](https://in.jooble.org/api/about) for India. The key arrives by email. Only configure the countries you have keys for.
+
+### 1. Clone the repository
+
+The clone and `cd` commands are the same in PowerShell, Command Prompt, Git Bash and macOS/Linux terminals:
 
 ```bash
-git clone https://github.com/areez-dot-cse/agent1.git && cd agent1
-python3 -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
-cp .env.example .env      # then fill in NVIDIA_API_KEY, JOOBLE_KEY_US, JOOBLE_KEY_IN
+git clone https://github.com/areez-dot-cse/TalentMarketScout.git
+cd TalentMarketScout
 ```
 
-**Check the keys** (one call each, and the keys are never printed):
+### 2. Create and activate a virtual environment
+
+Choose the instructions for your operating system.
+
+**Windows (PowerShell):**
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+If `py -3.12` is not recognised, check which Python versions are installed with `py --list`, then use an installed version that is **3.10 or newer** (for example, `py -3.11 -m venv .venv`). If the Python Launcher (`py`) is unavailable but `python --version` shows Python 3.10+, use:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks activation because script execution is disabled, allow it for the current terminal session and activate again:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
+
+In **Windows Command Prompt (cmd.exe)**, activate with:
+
+```bat
+.venv\Scripts\activate.bat
+```
+
+**macOS / Linux:**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+If `python3 --version` is below 3.10, install a supported Python version first and rerun these commands.
+
+When activation succeeds, your terminal prompt normally shows `(.venv)`.
+
+### 3. Install Python dependencies
+
+With the virtual environment activated, run this on Windows, macOS or Linux:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -e ".[dev]"
+```
+
+### 4. Configure API keys
+
+Create your local `.env` file.
+
+**Windows (PowerShell):**
+
+```powershell
+Copy-Item .env.example .env
+```
+
+**macOS / Linux / Git Bash:**
+
+```bash
+cp .env.example .env
+```
+
+Open `.env` in your editor and fill in the keys you have:
+
+```dotenv
+NVIDIA_API_KEY=your_nvidia_api_key
+JOOBLE_KEY_US=your_us_jooble_key
+JOOBLE_KEY_IN=your_india_jooble_key
+```
+
+The NVIDIA key is needed for live LLM calls. Each Jooble key enables searches for its corresponding country. Keep `.env` private and never commit API keys to Git.
+
+### 5. Check the API keys
+
+These smoke tests make live API requests (one model check and one Jooble search per configured country). They do not print the keys:
 
 ```bash
 python scripts/smoke_llm.py    # tool calling and structured output on the model
 python scripts/smoke_jobs.py   # one live Jooble search per configured country
 ```
 
-**CLI.** Both pauses are answered in the terminal. `--auto` skips plan review, and `--out` saves `brief.json`, `brief.md` and `transcript.md`.
+### 6. Run the CLI
+
+Both pauses are answered in the terminal. `--auto` skips plan review, and `--out` saves `brief.json`, `brief.md` and `transcript.md`.
 
 ```bash
 python -m scout.cli "Engineer, Texas"
 python -m scout.cli "Senior Data Analyst, Bangalore" --auto --out samples/my-run
 ```
 
-**Web UI and API**, served on one port:
+### 7. Build and run the Web UI and API
+
+Building the web UI requires **Node.js 20+**. With the Python virtual environment still activated, run:
 
 ```bash
-(cd frontend && npm install && npm run build)
-uvicorn scout.api:app --port 8000          # open http://localhost:8000
+cd frontend
+npm install
+npm run build
+cd ..
+python -m uvicorn scout.api:app --host 127.0.0.1 --port 8000
 ```
 
-**Docker** (the image Render runs):
+Then open [http://localhost:8000](http://localhost:8000). The built React app and FastAPI API are served from the same local server.
+
+### 8. Run with Docker (optional)
+
+Docker runs the same one-service image used for the Render deployment. Make sure you have created and populated `.env` first.
 
 ```bash
 docker build -t talent-market-scout .
 docker run --env-file .env -p 8000:8000 talent-market-scout
 ```
 
-**Tests.** 59 tests, all offline, using a fake LLM and fake HTTP. They cover:
+Then open [http://localhost:8000](http://localhost:8000).
+
+### 9. Run the tests
+
+The **59 tests run offline** using a fake LLM and fake HTTP clients. API keys are not required to run the test suite. They cover:
 - the whole graph, both pauses and the vague-answer re-ask;
 - plan edits and the more-than-200-ads batching path;
 - broadening and both outage paths (jobs API and LLM);
@@ -231,7 +334,7 @@ pytest -q
 | Jobs API as a `@tool` bound to the model | [`scout/tools/jooble.py`](scout/tools/jooble.py), [`scout/nodes/fetch.py`](scout/nodes/fetch.py) |
 | Structured output through Pydantic | [`scout/schemas.py`](scout/schemas.py), `structured_call` in [`scout/llm.py`](scout/llm.py) |
 | Web UI that handles the pause | [`frontend/`](frontend/) |
-| Deployed app | https://talent-market-scout-utdp.onrender.com |
+| Deployed app | https://talentmarketscout-es5w.onrender.com/ |
 | Second pause: approve or edit the plan | `review_plan` |
 | Retries on malformed output | `structured_call` in [`scout/llm.py`](scout/llm.py) |
 | Parallel batches with `Send` | Deliberately not used: sequential batches suit a rate-limited free endpoint (see Design decisions) |
